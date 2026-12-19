@@ -1,0 +1,502 @@
+{
+ "schema_version": 2,
+ "session": {
+  "schema_version": 2,
+  "session_id": "DH-20261215-132634-3278",
+  "started_utc": "2026-12-15T19:26:34Z",
+  "device_class": "Console",
+  "device_model": "PlayStation 5",
+  "tool": "ps5_uart",
+  "symptoms_user_input": [
+   "Console fault (errlog present)"
+  ],
+  "telemetry": {
+   "errlog_codes": [
+    "80800024"
+   ],
+   "uart_syscon_error_code": "C0020303",
+   "temp_soc_c": 47.6484375,
+   "temp_env_c": 23.953125
+  },
+  "observations": [
+   {
+    "id": "o1",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:34Z"
+   },
+   {
+    "id": "o2",
+    "key": "uart_syscon_error_code",
+    "value": "C0020303",
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:34Z"
+   },
+   {
+    "id": "o3",
+    "key": "temp_soc_c",
+    "value": 47.6484375,
+    "kind": "measurement",
+    "source": "tool",
+    "at": "2026-12-15T19:26:34Z",
+    "unit": "°C"
+   },
+   {
+    "id": "o4",
+    "key": "temp_env_c",
+    "value": 23.953125,
+    "kind": "measurement",
+    "source": "tool",
+    "at": "2026-12-15T19:26:34Z",
+    "unit": "°C"
+   },
+   {
+    "id": "o5",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:34Z"
+   },
+   {
+    "id": "o6",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:34Z"
+   },
+   {
+    "id": "o7",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o8",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o9",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o10",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o11",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o12",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o13",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:35Z"
+   },
+   {
+    "id": "o14",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o15",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o16",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o17",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o18",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o19",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o20",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:36Z"
+   },
+   {
+    "id": "o21",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:37Z"
+   },
+   {
+    "id": "o22",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:37Z"
+   },
+   {
+    "id": "o23",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:37Z"
+   },
+   {
+    "id": "o24",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:37Z"
+   },
+   {
+    "id": "o25",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:37Z"
+   },
+   {
+    "id": "o26",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:37Z"
+   },
+   {
+    "id": "o27",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o28",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o29",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o30",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022",
+     "808B0027"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o31",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022",
+     "808B0027"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o32",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022",
+     "808B0027"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o33",
+    "key": "errlog_codes",
+    "value": [
+     "C0020303",
+     "B0088108",
+     "80000009",
+     "80800000",
+     "80800024",
+     "80800022",
+     "808B0027"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:26:38Z"
+   },
+   {
+    "id": "o34",
+    "key": "errlog_codes",
+    "value": [
+     "80800024"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:41:33Z"
+   },
+   {
+    "id": "o35",
+    "key": "errlog_codes",
+    "value": [
+     "80800024"
+    ],
+    "kind": "code",
+    "source": "tool",
+    "at": "2026-12-15T19:41:33Z"
+   }
+  ],
+  "ml_prediction": {
+   "predicted_fault": "Corrupted internal NVMe SSD/OS firmware, failing SSD controller (SRAM/NAND), or USB PD / HDMI CEC peripheral communication fault triggering an OS panic (SU-101337-5 sequence).",
+   "source": "gemini",
+   "bench_steps": "1. Attempt to boot into Safe Mode (hold Power button until second beep) and perform a full system software reinstallation via USB drive.\n2. If software reinstallation fails or loop persists, test lines around the SSD controller (Dialog/Panasonic PMIC, NAND banks) and measure the +0.9V, +1.2V, and +1.8V SSD power rails for proper voltage stability during boot.\n3. Inspect the front USB-C PD controll",
+   "kb_used": false,
+   "predicted_role": "Trigger/Bumper"
+  },
+  "technician_verification": {
+   "input_source": "web",
+   "actual_fault_confirmed": true
+  },
+  "outcome": {
+   "repaired": true,
+   "fix": "Complete Firmware Reset/Reflash"
+  },
+  "notes": [],
+  "saved_utc": "2026-12-19T23:00:36Z",
+  "share_requested": true
+ },
+ "origin": {
+  "bench": "jaredg"
+ },
+ "queued_utc": "2026-12-19T23:00:36Z"
+}
